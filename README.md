@@ -1,4 +1,4 @@
-# DockerZdarova
+# Docker3darova
 
 Страница Docker3darova, упакованная в Docker и говорящая 3darova.
 
