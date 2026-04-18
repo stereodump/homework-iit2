@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docker3darova</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Здарова докер</h1>
+    <p>ЕЩе один заголовок чисто для души</p>
+    <button id="btn">Нажми</button>
+    <p id="message"></p>
+  </main>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const message = document.getElementById("message");
+
+    btn.addEventListener("click", () => {
+      message.textContent = "Зачем нажал?";
+    });
+  </script>
+</body>
+</html>
